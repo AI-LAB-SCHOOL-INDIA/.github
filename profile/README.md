@@ -1,12 +1,46 @@
-## Hi there 👋
+# AI LAB SCHOOL INDIA 🇮🇳
 
-<!--
+### Research. Build. Learn. Advance.
 
-**Here are some ideas to get you started:**
+An independent AI research and development
+ecosystem focused on building, studying,
+evaluating and advancing artificial intelligence
+through Indian innovation.
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## Our Mission
+
+To develop responsible, transparent and
+scientifically grounded AI systems while
+encouraging research, experimentation,
+education and collaboration.
+
+## Research Areas
+
+- Independent AI Model Development
+- Indian Language AI
+- Large Language Models
+- Multimodal AI
+- AI Training and Inference
+- Dataset Research and Provenance
+- AI Evaluation and Benchmarking
+- AI Safety and Alignment
+
+## Our Research Principles
+
+- Scientific integrity
+- Reproducible experiments
+- Transparent evaluation
+- Documented model development
+- Responsible AI development
+- Open collaboration
+
+## Our Projects
+
+Research projects and model repositories
+will be listed here as they are established.
+
+---
+
+**AI LAB SCHOOL INDIA**
+
+Research. Build. Learn. Advance.
